@@ -1,8 +1,6 @@
 # Codebase for the Paper "Type-Less yet Type-Aware Inductive Link Prediction with Pretrained Language Models" (EMNLP2025)
 
-This repository contains the code needed to replicate the experiments of the paper
-"Type-Less yet Type-Aware Inductive Link Prediction with Pretrained Language Models", 
-submitted at EMNLP 2025.
+This repository contains the code needed to replicate the experiments of the paper "Type-Less yet Type-Aware Inductive Link Prediction with Pretrained Language Models" (EMNLP 2025).
 
 ## Setting up the Environment
 
